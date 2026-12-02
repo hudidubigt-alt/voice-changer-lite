@@ -1,0 +1,6 @@
+# Only needed for: .onnx voice models, the rmvpe_onnx detector, ONNX export.
+# The lite default path (.pth models + fcpe/rmvpe) runs entirely on PyTorch.
+onnxruntime-gpu>=1.27 ; sys_platform != "darwin"
+onnxruntime ; sys_platform == "darwin"
+onnx
+onnxsim

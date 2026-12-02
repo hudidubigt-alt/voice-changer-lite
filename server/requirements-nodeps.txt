@@ -1,0 +1,4 @@
+# Install with:  pip install --no-deps -r requirements-nodeps.txt
+# (its runtime needs - torch, torchaudio, einops, local-attention - come from
+#  requirements.txt / your PyTorch install)
+torchfcpe>=0.0.4

@@ -1,0 +1,6 @@
+# Optional pitch detectors and features.
+librosa>=0.10.1     # crepe_full / crepe_tiny (also needs requirements-onnx.txt)
+torchcrepe          # crepe
+pyworld-prebuilt    # dio / harvest (CPU detectors)
+pyOpenSSL           # --https true with a self-signed certificate
+matplotlib          # VoRAS beta models only

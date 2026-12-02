@@ -1,0 +1,33 @@
+# ---------------------------------------------------------------------------
+# voice-changer LITE: core requirements
+#
+# PyTorch is NOT listed on purpose:
+#   * Google Colab already has a CUDA build installed.
+#   * Locally, install the CUDA build first (see README_LITE.md / setup_local.bat).
+#
+# torchfcpe (default pitch detector) is installed separately WITHOUT its
+# declared dependencies:  pip install --no-deps -r requirements-nodeps.txt
+# Its setup.py pulls librosa/numba/pydub/pretty_midi, but at runtime it only
+# needs torch + torchaudio + einops + local-attention (listed below).
+#
+# Optional extras (only install what you use):
+#   requirements-local.txt  -> "server audio" mode on your own PC (sounddevice)
+#   requirements-onnx.txt   -> .onnx models, rmvpe_onnx, ONNX export
+#   requirements-extra.txt  -> crepe / dio / harvest detectors, https, VoRAS
+# ---------------------------------------------------------------------------
+numpy
+scipy
+requests
+tqdm
+gdown
+uvicorn
+fastapi
+python-multipart
+pydantic
+python-socketio>=5.7,<6
+python-engineio>=4.3,<5
+websockets
+transformers>=4.27.0
+faiss-cpu
+einops
+local-attention

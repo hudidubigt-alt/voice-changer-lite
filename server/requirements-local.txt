@@ -1,0 +1,4 @@
+# Running on your own PC: adds "server audio" mode (Python talks to your
+# mic/speakers directly; lowest latency, the browser is only a control panel).
+-r requirements.txt
+sounddevice
